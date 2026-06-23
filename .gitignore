@@ -1,0 +1,7 @@
+node_modules/
+
+# Runtime data (created automatically on first run)
+data.json
+
+# Keep the answer key out of the candidate's repo!
+EVALUATOR_NOTES.md

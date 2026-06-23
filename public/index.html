@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shelfie — Reading List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>📚 Shelfie</h1>
+    <p class="tagline">Keep track of what you're reading.</p>
+
+    <section class="add-box">
+      <h2>Add a book</h2>
+      <input id="title" type="text" placeholder="Title">
+      <input id="author" type="text" placeholder="Author">
+      <select id="status">
+        <option value="to-read">To read</option>
+        <option value="reading">Reading</option>
+        <option value="read">Read</option>
+      </select>
+      <button id="addBtn">Add</button>
+    </section>
+
+    <section class="controls">
+      <input id="searchBox" type="text" placeholder="Search title or author...">
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="to-read">To read</option>
+        <option value="reading">Reading</option>
+        <option value="read">Read</option>
+      </select>
+    </section>
+
+    <p id="stats" class="stats"></p>
+
+    <ul id="bookList"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
